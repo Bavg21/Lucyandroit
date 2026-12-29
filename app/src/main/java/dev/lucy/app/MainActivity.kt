@@ -19,6 +19,7 @@ class MainActivity : ComponentActivity() {
                 modifier = Modifier.fillMaxSize().background(Color(0xFF3A3550)).safeDrawingPadding(),
                 factory = { context ->
                     WebView(context).apply {
+ layoutParams = android.view.ViewGroup.LayoutParams(-1, -1)
                         setBackgroundColor(android.graphics.Color.TRANSPARENT)
                         val html = """<html><body style="margin:0;height:100vh;display:flex;justify-content:center;align-items:center">
                             <img src="lucy_base.svg" style="max-width:90%;max-height:90%"></body></html>"""
